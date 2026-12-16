@@ -5,11 +5,12 @@ import useActiveSection from '../hooks/useActiveSection'
 
 /* ---------------- Data ---------------- */
 const LOGOS = [
-  { src: `${import.meta.env.BASE_URL}logo2.png`, alt: 'IEM Kolkata' },
-  { src: `${import.meta.env.BASE_URL}logo3.png`, alt: 'UEM Kolkata' },
-  { src: `${import.meta.env.BASE_URL}logo1.png`, alt: 'IEEE Kolkata Section' },
-  { src: `${import.meta.env.BASE_URL}logo4.png`, alt: 'Partner Logo 4' },
-  { src: `${import.meta.env.BASE_URL}logo5.png`, alt: 'Partner Logo 5' },
+  { src: `${import.meta.env.BASE_URL}ieee mb tag blue pne.png`, alt: 'IEEE', className: 'partner-logo-ieee' },
+  { src: `${import.meta.env.BASE_URL}logo2.png`, alt: 'IEM Kolkata', href: 'https://iem.edu.in/', className: 'partner-logo-iem' },
+  { src: `${import.meta.env.BASE_URL}logo3.png`, alt: 'UEM Data Science', href: 'https://www.linkedin.com/company/cse-data-science-uemkolkata/' },
+  { src: `${import.meta.env.BASE_URL}logo1.png`, alt: 'IEEE Kolkata Section', href: 'https://ewh.ieee.org/r10/calcutta/' },
+  { src: `${import.meta.env.BASE_URL}logo4.png`, alt: 'UEM Data Science', href: 'https://www.linkedin.com/company/cse-data-science-uemkolkata/' },
+  { src: `${import.meta.env.BASE_URL}logo5.png`, alt: 'UEM Kolkata', href: 'https://uem.edu.in/uem-kolkata/' },
 ]
 
 const CONTACT = {
@@ -19,8 +20,7 @@ const CONTACT = {
 }
 
 const SOCIALS = [
-  { id: 'facebook', label: 'Facebook', href: '#' },
-  { id: 'linkedin', label: 'LinkedIn', href: '#' },
+  { id: 'linkedin', label: 'LinkedIn', href: 'https://www.linkedin.com/company/cse-data-science-uemkolkata/' },
 ]
 
 const NAV_ITEMS = [
@@ -147,7 +147,7 @@ export default function Navbar({ onNavClick, onSubPage, activePage, activeNavSou
   const handleChildClick = (child, parentId) => {
     close()
     if (child.type === 'scroll') {
-      onNavClick({ preventDefault: () => {} }, child.target)
+      onNavClick({ preventDefault: () => { } }, child.target)
     } else {
       onSubPage(child.id, parentId)
     }
@@ -248,8 +248,20 @@ export default function Navbar({ onNavClick, onSubPage, activePage, activeNavSou
 
             <div className="partner-logos">
               {LOGOS.map((logo, i) => (
-                <div key={i} className="partner-logo">
-                  <img src={logo.src} alt={logo.alt} />
+                <div key={i} className={`partner-logo${logo.className ? ` ${logo.className}` : ''}`}>
+                  {logo.href ? (
+                    <a
+                      href={logo.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={logo.alt}
+                      className="partner-logo-link"
+                    >
+                      <img src={logo.src} alt={logo.alt} />
+                    </a>
+                  ) : (
+                    <img src={logo.src} alt={logo.alt} />
+                  )}
                 </div>
               ))}
             </div>
@@ -390,9 +402,21 @@ export default function Navbar({ onNavClick, onSubPage, activePage, activeNavSou
         })}
 
         <div className="mobile-logos">
-          {LOGOS.map((logo, i) => (
-            <img key={i} src={logo.src} alt={logo.alt} />
-          ))}
+          {LOGOS.map((logo, i) =>
+            logo.href ? (
+              <a
+                key={i}
+                href={logo.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={logo.alt}
+              >
+                <img src={logo.src} alt={logo.alt} />
+              </a>
+            ) : (
+              <img key={i} src={logo.src} alt={logo.alt} />
+            )
+          )}
         </div>
       </div>
     </>

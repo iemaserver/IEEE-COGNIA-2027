@@ -42,7 +42,7 @@ export default function ConferenceCommittee() {
             Conference Organisers
           </h1>
 
-          
+
         </div>
 
 
@@ -91,8 +91,8 @@ export default function ConferenceCommittee() {
 
               <TreeCard
                 label="Co-Patron"
-                name="Prof.(Dr). Malay Ganguly"
-                org="Dean – Academics, IEM Kolkata, UEM Kolkata"
+                name="Prof.(Dr). Abir Chattopadhyay"
+                org="Dean – Research, IEM Kolkata, UEM Kolkata"
               />
 
               <TreeCard
@@ -103,20 +103,20 @@ export default function ConferenceCommittee() {
 
               <TreeCard
                 label="Co-Patron"
-                name="Prof.(Dr). Abir Chattopadhyay"
-                org="Dean – Research, IEM Kolkata, UEM Kolkata"
-              />
-
-              <TreeCard
-                label="Co-Patron"
-                name="Prof.(Dr). Sukalyan Goswami"
-                org="Registrar, IEM Kolkata, UEM Kolkata"
+                name="Prof.(Dr). Malay Ganguly"
+                org="Dean – Academics, IEM Kolkata, UEM Kolkata"
               />
 
               <TreeCard
                 label="Co-Patron"
                 name="Prof.(Dr). Rajiv Ganguly"
                 org="Dean – Science, IEM Kolkata, UEM Kolkata"
+              />
+
+              <TreeCard
+                label="Co-Patron"
+                name="Prof.(Dr). Sukalyan Goswami"
+                org="Registrar, IEM Kolkata, UEM Kolkata"
               />
 
             </div>
@@ -163,7 +163,7 @@ export default function ConferenceCommittee() {
                 variant="primary"
                 label="General Chair"
                 name="Prof.(Dr). Jitendra Nath Bera"
-                org="Dean, Calcutta University"
+                org="Dean and Professor, Calcutta University"
               />
             </div>
 
@@ -211,7 +211,7 @@ export default function ConferenceCommittee() {
               variant="primary"
               label="Organizing Chair"
               name="Prof.(Dr). Nilanjan Chatterjee"
-              org="Head of the Department CSE(Data Science), IEM Kolkata, UEM Kolkata"
+              org="Head of the Department, CSE(Data Science), IEM Kolkata, UEM Kolkata"
             />
 
             <div className="hierarchy-connector" />
@@ -243,7 +243,7 @@ export default function ConferenceCommittee() {
               variant="primary"
               label="Publicity Chair"
               name="Prof.(Dr). Nilanjan Chatterjee"
-              org="Head of the Department CSE(Data Science), IEM Kolkata, UEM Kolkata"
+              org="Head of the Department, CSE(Data Science), IEM Kolkata, UEM Kolkata"
             />
 
             <div className="hierarchy-connector" />
@@ -289,7 +289,7 @@ export default function ConferenceCommittee() {
               variant="primary"
               label="Finance Chair"
               name="Prof. Subhojit Paul"
-              org="Assistant Professor, IEM Kolkata, UEM Kolkata"
+              org="Assistant Professor, CSE(Data Science), IEM Kolkata, UEM Kolkata"
             />
 
             <TreeCard
@@ -302,8 +302,8 @@ export default function ConferenceCommittee() {
             <TreeCard
               variant="primary"
               label="Website Chair"
-              name="Prof.(Dr). Buddhadeb Pradhan"
-              org="Assistant HoD, CSE(Data Science), IEM Kolkata, UEM Kolkata"
+              name="Prof. Subhojit Paul"
+              org="Assistant Professor, CSE(Data Science), IEM Kolkata, UEM Kolkata"
             />
 
             <TreeCard
@@ -349,13 +349,13 @@ export default function ConferenceCommittee() {
               <TreeCard
                 label="TPC Co-Chair"
                 name="Prof. Subhojit Paul"
-                org="Assistant Professor, IEM Kolkata, UEM Kolkata"
+                org="Assistant Professor,CSE(Data Science), IEM Kolkata, UEM Kolkata"
               />
 
               <TreeCard
                 label="TPC Co-Chair"
                 name="Prof.(Dr). Rakesh Das"
-                org="Associate Professor, IEM Kolkata, UEM Kolkata"
+                org="Associate Professor,CSE(Data Science), IEM Kolkata, UEM Kolkata"
               />
 
             </div>
@@ -381,7 +381,7 @@ export default function ConferenceCommittee() {
               <TreeCard
                 label="Publication Co-Chair"
                 name="Prof.(Dr). Nilanjan Chatterjee"
-                org="Head of the Department CSE(Data Science), IEM Kolkata, UEM Kolkata"
+                org="Head of the Department, CSE(Data Science), IEM Kolkata, UEM Kolkata"
               />
 
             </div>

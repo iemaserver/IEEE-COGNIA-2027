@@ -105,13 +105,13 @@ export default function NationalCommittee() {
       name: 'Bibhas Chandra Dhara',
       role: 'Professor',
       dept: '',
-      org: 'jadavpur University',
+      org: 'Jadavpur University',
     },
     {
       name: 'Siddhayan Banerjee',
       role: 'Director',
       dept: '',
-      org: 'EY',
+      org: 'Ernst & Young',
     },
     {
       name: 'Sonamoni Mahato',
@@ -163,8 +163,8 @@ export default function NationalCommittee() {
             {members.map((m, i) => (
               <div className="member-card" key={i}>
                 <div className="member-info">
-                  <div className="member-role">{m.role}</div>
                   <div className="member-name">{m.name}</div>
+                  <div className="member-role">{m.role}</div>
                   {m.dept && <div className="member-org">{m.dept}</div>}
                   <div className="member-org">{m.org}</div>
                 </div>

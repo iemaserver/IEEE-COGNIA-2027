@@ -91,8 +91,8 @@ export default function InternationalCommittee() {
             {members.map((m, i) => (
               <div className="member-card" key={i}>
                 <div className="member-info">
-                  <div className="member-role">{m.role}</div>
                   <div className="member-name">{m.name}</div>
+                  <div className="member-role">{m.role}</div>
                   {m.dept && <div className="member-org">{m.dept}</div>}
                   <div className="member-org">{m.org}</div>
                 </div>

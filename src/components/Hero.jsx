@@ -64,7 +64,7 @@ export default function Hero({ onNavClick, onSubPage }) {
 
         <p className="conf-record">
           IEEE Conference Record Number:{' '}
-          <strong>#xxxxx</strong>
+          <strong>74214,Hybrid (In-person and Virtual)</strong>
         </p>
 
         <div className="hero-meta">
