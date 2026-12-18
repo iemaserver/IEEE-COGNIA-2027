@@ -92,19 +92,19 @@ export default function ConferenceCommittee() {
               <TreeCard
                 label="Co-Patron"
                 name="Prof.(Dr). Abir Chattopadhyay"
-                org="Dean – Research, IEM Kolkata, UEM Kolkata"
-              />
-
-              <TreeCard
-                label="Co-Patron"
-                name="Prof.(Dr). Sanghamitra Poddar"
-                org="Dean – Alumni, IEM Kolkata, UEM Kolkata"
+                org="Provost – Research, IEM Kolkata, UEM Kolkata"
               />
 
               <TreeCard
                 label="Co-Patron"
                 name="Prof.(Dr). Malay Ganguly"
                 org="Dean – Academics, IEM Kolkata, UEM Kolkata"
+              />
+
+              <TreeCard
+                label="Co-Patron"
+                name="Prof.(Dr). Sanghamitra Poddar"
+                org="Dean – Alumni, IEM Kolkata, UEM Kolkata"
               />
 
               <TreeCard
@@ -141,9 +141,9 @@ export default function ConferenceCommittee() {
             <div style={{ width: '100%', display: 'flex', justifyContent: 'center', marginTop: '20px' }}>
               <TreeCard
                 variant="primary"
-                label="Honarary Chair"
-                name="Prof.(Dr). Samuel Soma A"
-                org="Director – IQAC,  IEM Kolkata, UEM Kolkata"
+                label="Conference Chair"
+                name="Prof.(Dr). Susanta Ray"
+                org="Professor, Jadavpur University and Secretary, IEEE Kolkata Section"
               />
             </div>
 
@@ -174,16 +174,6 @@ export default function ConferenceCommittee() {
                 label="Convener"
                 name="Prof.(Dr). Rajashree Paul"
                 org="Director – IQAC, IEM Kolkata, UEM Kolkata"
-              />
-            </div>
-
-            {/* Box 5 */}
-            <div style={{ width: '100%', display: 'flex', justifyContent: 'center', marginTop: '20px' }}>
-              <TreeCard
-                variant="primary"
-                label="Conference Chair"
-                name="Prof.(Dr). Susanta Ray"
-                org="Professor, Jadavpur University and Secretary, IEEE Kolkata Section"
               />
             </div>
 
