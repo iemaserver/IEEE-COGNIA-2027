@@ -236,13 +236,11 @@ export default function Navbar({ onNavClick, onSubPage, activePage, activeNavSou
               onClick={(e) => handleItemClick(e, { id: 'home' })}
             >
               <span className="brand-text">
-                <span className="brand-title">
-                  IEEE <span className="brand-accent">COGNIA 2027</span>
-                </span>
-                <span className="brand-subtitle">
-                  <span className="subtitle-line-1">International Conference on Cognitive AI, Data Science,</span>
-                  <span className="subtitle-line-2">Embedded Systems, Electronics & Intelligent Computing</span>
-                </span>
+                <img
+                  src={`${import.meta.env.BASE_URL}lo.jpeg`}
+                  alt="IEEE COGNIA 2027"
+                  className="brand-logo-img"
+                />
               </span>
             </a>
 

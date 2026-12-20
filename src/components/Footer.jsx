@@ -10,6 +10,7 @@ export default function Footer({ onNavClick }) {
       <div className="footer-3d-grid" />
       <div className="footer-layout">
         <div className="footer-ieee-logo footer-ieee-logo-left">
+          <img src={`${import.meta.env.BASE_URL}lo.jpeg`} alt="IEEE COGNIA 2027" className="footer-cognia-logo" />
           <img src={`${import.meta.env.BASE_URL}ieee mb tagline white png.png`} alt="IEEE" />
         </div>
         <div className="footer-main">
@@ -56,6 +57,7 @@ export default function Footer({ onNavClick }) {
           </div>
         </div>
         <div className="footer-ieee-logo footer-ieee-logo-right">
+          <img src={`${import.meta.env.BASE_URL}lo.jpeg`} alt="IEEE COGNIA 2027" className="footer-cognia-logo" />
           <img src={`${import.meta.env.BASE_URL}ieee mb tagline white png.png`} alt="IEEE" />
         </div>
       </div>

@@ -13,7 +13,7 @@
 
 /* ---- push page content below fixed header ---- */
 body {
-  padding-top: 170px;
+  padding-top: 179px;
 }
 
 /* ============================================================
@@ -130,6 +130,20 @@ body {
   grid-template-columns: auto minmax(0, 1fr);
   gap: 24px;
   align-items: center;
+}
+
+.brand-logo-img {
+  height: 68px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+  align-self: flex-start;
+  margin-bottom: 0;
+  transition: height 0.4s ease;
+}
+
+.site-header.scrolled .brand-logo-img {
+  height: 48px;
 }
 
 .partner-logos {
@@ -729,13 +743,13 @@ body {
   }
 
   body {
-    padding-top: 235px;
+    padding-top: 242px;
   }
 
   /* Match the header's tallest (unscrolled) height at this breakpoint so
      the panel never opens with its first item hidden/clipped behind it. */
   .mobile-menu {
-    padding-top: 235px;
+    padding-top: 242px;
   }
 }
 
@@ -750,11 +764,11 @@ body {
   }
 
   body {
-    padding-top: 157px;
+    padding-top: 178px;
   }
 
   .mobile-menu {
-    padding-top: 157px;
+    padding-top: 178px;
   }
 
   .subtitle-line-1,
@@ -769,7 +783,7 @@ body {
   }
 
   body {
-    padding-top: 195px;
+    padding-top: 116px;
   }
 
   .brand-title {
@@ -782,7 +796,7 @@ body {
   }
 
   .mobile-menu {
-    padding-top: 195px;
+    padding-top: 116px;
   }
 
   .logo-bar-inner {
@@ -804,5 +818,10 @@ body {
   .cmt-acknowledgment {
     width: 100%;
     padding-bottom: 6px;
+  }
+
+  .brand-logo-img {
+    height: 46px;
+    align-self: center;
   }
 }
