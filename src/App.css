@@ -1475,8 +1475,12 @@ button {
   align-items: center;
   gap: 6px;
   font-size: 14px;
-  color: var(--gray-600);
+  color: #000000;
   font-weight: 500;
+}
+
+.hero-location-link {
+  color: #000000;
 }
 
 .hero-meta-item .iconify {
@@ -2534,6 +2538,21 @@ button {
 }
 
 @media (max-width: 768px) {
+  .footer-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-ieee-logo-right {
+    display: none;
+  }
+
+  .footer-ieee-logo-left {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+  }
+
   .footer-grid {
     grid-template-columns: 1fr;
     gap: 32px;
